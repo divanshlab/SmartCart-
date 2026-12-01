@@ -1,0 +1,2078 @@
+TransactionID,Item
+1,bottled water
+1,bread
+1,citrus fruit
+1,other vegetables
+2,other vegetables
+3,root vegetables
+3,whole milk
+4,bread
+4,other vegetables
+4,soda
+5,chocolate
+5,other vegetables
+5,whole milk
+6,bottled water
+6,other vegetables
+7,butter
+7,cream cheese
+7,other vegetables
+7,rolls/buns
+7,whole milk
+8,other vegetables
+8,rolls/buns
+8,root vegetables
+8,soda
+8,whole milk
+9,rolls/buns
+10,tropical fruit
+11,margarine
+11,other vegetables
+11,rolls/buns
+11,whole milk
+12,curd
+13,rolls/buns
+13,yogurt
+14,other vegetables
+14,rolls/buns
+14,whole milk
+15,root vegetables
+16,bottled water
+16,bread
+16,whole milk
+16,yogurt
+17,other vegetables
+17,rolls/buns
+18,soda
+19,other vegetables
+19,soda
+19,whole milk
+20,citrus fruit
+20,curd
+21,frozen vegetables
+21,other vegetables
+21,rolls/buns
+21,whole milk
+22,whole milk
+23,other vegetables
+23,rolls/buns
+23,whole milk
+24,rolls/buns
+24,soda
+25,chocolate
+26,citrus fruit
+26,other vegetables
+27,bread
+27,citrus fruit
+27,curd
+27,other vegetables
+27,rolls/buns
+27,soda
+27,whole milk
+28,bottled water
+28,curd
+28,other vegetables
+28,whole milk
+29,butter
+29,rolls/buns
+29,whole milk
+30,rolls/buns
+31,chocolate
+32,frozen vegetables
+33,soda
+34,bread
+34,other vegetables
+34,rolls/buns
+34,whole milk
+35,cream cheese
+35,other vegetables
+35,whole milk
+36,whole milk
+37,other vegetables
+37,whole milk
+38,butter
+38,other vegetables
+38,whole milk
+39,root vegetables
+40,other vegetables
+40,whole milk
+41,other vegetables
+42,curd
+43,other vegetables
+43,rolls/buns
+43,whole milk
+44,frozen vegetables
+45,other vegetables
+45,tropical fruit
+46,citrus fruit
+46,other vegetables
+46,rolls/buns
+46,tropical fruit
+46,whole milk
+47,chocolate
+48,frozen vegetables
+48,other vegetables
+49,rolls/buns
+50,bottled water
+51,bottled water
+51,margarine
+52,yogurt
+53,coffee
+53,tropical fruit
+53,yogurt
+54,coffee
+54,frozen vegetables
+54,yogurt
+55,citrus fruit
+55,coffee
+55,frozen vegetables
+55,other vegetables
+55,rolls/buns
+55,root vegetables
+55,soda
+55,whole milk
+56,bottled water
+56,cream cheese
+56,yogurt
+57,other vegetables
+57,rolls/buns
+57,yogurt
+58,bottled water
+58,cream cheese
+58,other vegetables
+59,root vegetables
+60,coffee
+61,chocolate
+61,other vegetables
+61,rolls/buns
+61,tropical fruit
+61,whole milk
+61,yogurt
+62,coffee
+62,cream cheese
+62,other vegetables
+62,tropical fruit
+62,whole milk
+63,citrus fruit
+63,coffee
+63,other vegetables
+63,rolls/buns
+63,soda
+63,whole milk
+64,other vegetables
+64,tropical fruit
+64,whole milk
+65,coffee
+66,bottled water
+66,butter
+66,rolls/buns
+66,soda
+67,coffee
+68,butter
+68,soda
+69,soda
+70,margarine
+71,other vegetables
+71,rolls/buns
+71,whole milk
+72,curd
+73,bread
+73,butter
+73,margarine
+74,butter
+74,yogurt
+75,sausage
+75,soda
+75,whole milk
+76,butter
+76,other vegetables
+77,bread
+77,chocolate
+77,other vegetables
+77,sausage
+77,whole milk
+78,curd
+79,bottled water
+79,other vegetables
+79,rolls/buns
+79,whole milk
+80,bottled water
+80,curd
+80,other vegetables
+81,citrus fruit
+81,soda
+81,yogurt
+82,rolls/buns
+82,soda
+82,yogurt
+83,chocolate
+83,other vegetables
+84,root vegetables
+84,soda
+84,whole milk
+85,rolls/buns
+85,tropical fruit
+85,whole milk
+86,coffee
+86,other vegetables
+86,soda
+87,rolls/buns
+88,other vegetables
+88,whole milk
+89,bottled water
+89,chocolate
+89,cream cheese
+89,other vegetables
+90,bottled water
+90,curd
+90,frozen vegetables
+91,curd
+91,rolls/buns
+91,yogurt
+92,coffee
+92,whole milk
+93,rolls/buns
+94,frozen vegetables
+95,root vegetables
+95,whole milk
+96,chocolate
+96,citrus fruit
+96,rolls/buns
+97,bread
+98,other vegetables
+98,root vegetables
+99,soda
+100,other vegetables
+100,rolls/buns
+100,whole milk
+101,other vegetables
+102,frozen vegetables
+102,rolls/buns
+103,bread
+103,tropical fruit
+103,yogurt
+104,other vegetables
+104,rolls/buns
+104,whole milk
+105,bread
+106,other vegetables
+106,tropical fruit
+106,whole milk
+107,butter
+108,other vegetables
+108,rolls/buns
+108,whole milk
+109,other vegetables
+109,rolls/buns
+109,soda
+109,whole milk
+109,yogurt
+110,margarine
+111,rolls/buns
+112,chocolate
+112,cream cheese
+112,margarine
+112,soda
+113,citrus fruit
+113,other vegetables
+113,soda
+113,whole milk
+114,bottled water
+114,margarine
+115,root vegetables
+115,whole milk
+116,tropical fruit
+117,bottled water
+117,yogurt
+118,other vegetables
+118,rolls/buns
+118,whole milk
+119,other vegetables
+119,root vegetables
+119,sausage
+119,tropical fruit
+119,whole milk
+120,bread
+120,rolls/buns
+120,soda
+120,whole milk
+121,butter
+122,rolls/buns
+122,whole milk
+123,other vegetables
+124,other vegetables
+124,sausage
+125,rolls/buns
+125,soda
+125,tropical fruit
+126,margarine
+126,other vegetables
+127,other vegetables
+127,sausage
+128,yogurt
+129,frozen vegetables
+130,sausage
+131,bread
+132,other vegetables
+133,bottled water
+133,yogurt
+134,soda
+135,frozen vegetables
+136,frozen vegetables
+136,rolls/buns
+136,whole milk
+137,rolls/buns
+137,root vegetables
+137,sausage
+137,soda
+137,whole milk
+138,bottled water
+139,chocolate
+139,other vegetables
+139,rolls/buns
+140,bread
+140,other vegetables
+141,other vegetables
+141,tropical fruit
+141,yogurt
+142,margarine
+142,other vegetables
+142,rolls/buns
+142,whole milk
+143,rolls/buns
+143,root vegetables
+143,soda
+143,whole milk
+143,yogurt
+144,frozen vegetables
+144,margarine
+144,tropical fruit
+145,chocolate
+145,margarine
+145,rolls/buns
+145,root vegetables
+145,soda
+145,whole milk
+146,root vegetables
+146,whole milk
+147,margarine
+147,rolls/buns
+147,tropical fruit
+147,whole milk
+148,citrus fruit
+148,rolls/buns
+148,whole milk
+149,other vegetables
+149,root vegetables
+149,soda
+149,tropical fruit
+149,whole milk
+150,bottled water
+150,other vegetables
+150,soda
+151,other vegetables
+151,whole milk
+152,other vegetables
+153,citrus fruit
+153,other vegetables
+154,other vegetables
+154,rolls/buns
+154,whole milk
+155,soda
+156,butter
+156,other vegetables
+156,rolls/buns
+156,whole milk
+156,yogurt
+157,other vegetables
+157,whole milk
+158,rolls/buns
+158,soda
+159,chocolate
+159,sausage
+160,bread
+160,butter
+161,citrus fruit
+161,whole milk
+162,root vegetables
+162,tropical fruit
+162,whole milk
+162,yogurt
+163,margarine
+163,yogurt
+164,coffee
+165,other vegetables
+165,rolls/buns
+165,root vegetables
+165,yogurt
+166,other vegetables
+166,root vegetables
+167,coffee
+167,rolls/buns
+168,margarine
+169,bread
+169,butter
+169,coffee
+169,other vegetables
+170,chocolate
+170,cream cheese
+171,other vegetables
+171,rolls/buns
+171,whole milk
+172,other vegetables
+172,tropical fruit
+173,bottled water
+173,butter
+173,whole milk
+174,root vegetables
+175,bread
+176,curd
+176,whole milk
+177,citrus fruit
+177,curd
+177,margarine
+177,other vegetables
+177,rolls/buns
+177,soda
+177,whole milk
+178,bottled water
+178,other vegetables
+178,sausage
+178,yogurt
+179,other vegetables
+179,sausage
+179,yogurt
+180,citrus fruit
+180,other vegetables
+180,rolls/buns
+180,soda
+180,whole milk
+180,yogurt
+181,curd
+182,citrus fruit
+182,rolls/buns
+182,root vegetables
+182,whole milk
+183,other vegetables
+183,rolls/buns
+184,other vegetables
+184,rolls/buns
+184,tropical fruit
+185,tropical fruit
+185,yogurt
+186,sausage
+186,yogurt
+187,bottled water
+187,bread
+187,chocolate
+187,yogurt
+188,whole milk
+189,tropical fruit
+190,cream cheese
+190,other vegetables
+191,other vegetables
+191,yogurt
+192,coffee
+193,butter
+193,chocolate
+193,frozen vegetables
+194,rolls/buns
+194,soda
+195,bottled water
+195,other vegetables
+196,coffee
+196,frozen vegetables
+196,other vegetables
+196,tropical fruit
+197,other vegetables
+197,rolls/buns
+197,whole milk
+198,frozen vegetables
+199,other vegetables
+199,yogurt
+200,chocolate
+200,curd
+200,other vegetables
+201,butter
+201,citrus fruit
+201,cream cheese
+201,other vegetables
+201,rolls/buns
+201,whole milk
+202,tropical fruit
+203,rolls/buns
+203,root vegetables
+203,whole milk
+203,yogurt
+204,margarine
+204,other vegetables
+204,rolls/buns
+204,whole milk
+204,yogurt
+205,rolls/buns
+205,whole milk
+206,rolls/buns
+206,yogurt
+207,cream cheese
+207,other vegetables
+207,whole milk
+208,citrus fruit
+208,other vegetables
+208,rolls/buns
+209,rolls/buns
+209,yogurt
+210,other vegetables
+210,rolls/buns
+210,tropical fruit
+210,whole milk
+211,citrus fruit
+212,curd
+212,other vegetables
+213,frozen vegetables
+213,other vegetables
+213,whole milk
+214,margarine
+215,other vegetables
+215,root vegetables
+215,tropical fruit
+216,bread
+217,yogurt
+218,bottled water
+218,soda
+219,rolls/buns
+219,sausage
+220,soda
+221,other vegetables
+221,whole milk
+222,soda
+223,rolls/buns
+223,soda
+223,tropical fruit
+224,bottled water
+224,frozen vegetables
+224,soda
+225,other vegetables
+225,rolls/buns
+225,whole milk
+226,bottled water
+226,margarine
+227,other vegetables
+227,rolls/buns
+227,root vegetables
+227,whole milk
+228,whole milk
+228,yogurt
+229,frozen vegetables
+230,frozen vegetables
+230,other vegetables
+230,yogurt
+231,other vegetables
+231,whole milk
+232,bread
+232,curd
+232,sausage
+232,soda
+233,soda
+234,citrus fruit
+234,other vegetables
+234,sausage
+235,coffee
+236,chocolate
+236,tropical fruit
+236,whole milk
+237,bread
+237,butter
+237,other vegetables
+237,root vegetables
+237,whole milk
+238,other vegetables
+238,tropical fruit
+238,whole milk
+239,bread
+239,margarine
+239,other vegetables
+239,whole milk
+240,rolls/buns
+240,soda
+241,bottled water
+241,other vegetables
+241,soda
+242,coffee
+242,other vegetables
+242,rolls/buns
+242,root vegetables
+242,soda
+242,whole milk
+243,bottled water
+243,rolls/buns
+243,whole milk
+244,citrus fruit
+245,bottled water
+245,frozen vegetables
+246,yogurt
+247,bread
+247,curd
+247,other vegetables
+247,rolls/buns
+248,cream cheese
+248,other vegetables
+248,rolls/buns
+248,soda
+248,whole milk
+249,margarine
+249,other vegetables
+249,rolls/buns
+249,whole milk
+250,butter
+250,curd
+250,other vegetables
+250,rolls/buns
+250,tropical fruit
+250,whole milk
+251,coffee
+251,cream cheese
+251,other vegetables
+251,rolls/buns
+251,whole milk
+252,other vegetables
+252,rolls/buns
+252,whole milk
+253,rolls/buns
+254,bottled water
+254,other vegetables
+254,yogurt
+255,other vegetables
+255,rolls/buns
+256,other vegetables
+256,whole milk
+257,bread
+257,chocolate
+257,other vegetables
+257,rolls/buns
+257,whole milk
+258,butter
+258,rolls/buns
+259,chocolate
+259,tropical fruit
+260,yogurt
+261,rolls/buns
+262,sausage
+263,citrus fruit
+263,curd
+263,other vegetables
+263,rolls/buns
+263,whole milk
+264,chocolate
+264,other vegetables
+264,rolls/buns
+264,root vegetables
+264,tropical fruit
+264,whole milk
+265,coffee
+265,root vegetables
+265,soda
+265,whole milk
+266,soda
+267,butter
+267,other vegetables
+267,yogurt
+268,margarine
+268,sausage
+269,citrus fruit
+269,yogurt
+270,bread
+270,other vegetables
+270,tropical fruit
+270,whole milk
+271,bottled water
+271,coffee
+271,frozen vegetables
+271,whole milk
+272,other vegetables
+272,rolls/buns
+272,root vegetables
+272,whole milk
+273,bread
+273,citrus fruit
+273,coffee
+274,chocolate
+275,bread
+275,rolls/buns
+276,chocolate
+276,tropical fruit
+276,yogurt
+277,bread
+278,rolls/buns
+278,whole milk
+278,yogurt
+279,bread
+279,citrus fruit
+279,margarine
+280,curd
+281,curd
+281,whole milk
+281,yogurt
+282,root vegetables
+282,tropical fruit
+282,whole milk
+283,butter
+283,other vegetables
+284,butter
+284,other vegetables
+284,whole milk
+285,butter
+285,other vegetables
+285,whole milk
+286,bottled water
+286,coffee
+287,soda
+288,butter
+288,citrus fruit
+288,coffee
+288,whole milk
+289,rolls/buns
+289,whole milk
+290,chocolate
+290,rolls/buns
+290,sausage
+290,whole milk
+291,butter
+291,chocolate
+291,frozen vegetables
+291,other vegetables
+291,root vegetables
+291,whole milk
+292,margarine
+292,rolls/buns
+292,whole milk
+293,chocolate
+294,chocolate
+294,cream cheese
+294,curd
+294,other vegetables
+294,rolls/buns
+294,tropical fruit
+295,cream cheese
+295,margarine
+295,sausage
+296,rolls/buns
+296,soda
+296,tropical fruit
+296,whole milk
+297,butter
+297,curd
+297,yogurt
+298,cream cheese
+298,other vegetables
+298,rolls/buns
+298,whole milk
+299,rolls/buns
+299,tropical fruit
+299,yogurt
+300,coffee
+300,other vegetables
+300,soda
+301,chocolate
+302,bottled water
+302,other vegetables
+302,rolls/buns
+302,whole milk
+303,citrus fruit
+304,rolls/buns
+305,chocolate
+305,rolls/buns
+305,whole milk
+306,chocolate
+306,margarine
+307,cream cheese
+308,bread
+308,other vegetables
+308,rolls/buns
+308,root vegetables
+308,whole milk
+309,curd
+309,other vegetables
+310,margarine
+310,whole milk
+311,bread
+311,rolls/buns
+312,butter
+312,other vegetables
+312,whole milk
+313,margarine
+313,soda
+314,root vegetables
+315,tropical fruit
+316,curd
+316,other vegetables
+316,rolls/buns
+316,root vegetables
+316,whole milk
+317,root vegetables
+317,yogurt
+318,butter
+318,other vegetables
+318,whole milk
+319,butter
+320,bottled water
+320,other vegetables
+321,bread
+321,rolls/buns
+321,whole milk
+322,bread
+322,citrus fruit
+322,other vegetables
+322,rolls/buns
+322,root vegetables
+322,whole milk
+323,frozen vegetables
+323,other vegetables
+323,soda
+324,other vegetables
+324,whole milk
+324,yogurt
+325,chocolate
+325,other vegetables
+325,root vegetables
+325,whole milk
+326,butter
+326,other vegetables
+326,soda
+326,tropical fruit
+326,whole milk
+327,yogurt
+328,other vegetables
+328,whole milk
+328,yogurt
+329,other vegetables
+329,root vegetables
+329,sausage
+329,whole milk
+330,bottled water
+330,chocolate
+331,sausage
+332,bottled water
+332,other vegetables
+332,root vegetables
+332,whole milk
+333,other vegetables
+333,soda
+333,whole milk
+334,other vegetables
+334,whole milk
+335,tropical fruit
+336,bottled water
+336,chocolate
+336,rolls/buns
+336,whole milk
+337,other vegetables
+337,sausage
+337,yogurt
+338,bottled water
+338,other vegetables
+339,margarine
+339,other vegetables
+339,rolls/buns
+339,whole milk
+339,yogurt
+340,chocolate
+340,rolls/buns
+341,whole milk
+342,bread
+342,other vegetables
+342,soda
+342,whole milk
+343,soda
+344,bottled water
+344,butter
+344,rolls/buns
+344,soda
+345,whole milk
+346,other vegetables
+347,coffee
+347,margarine
+347,other vegetables
+348,other vegetables
+348,rolls/buns
+348,root vegetables
+348,whole milk
+349,coffee
+349,other vegetables
+350,margarine
+350,yogurt
+351,cream cheese
+351,other vegetables
+351,root vegetables
+352,soda
+352,whole milk
+353,rolls/buns
+353,soda
+353,whole milk
+354,yogurt
+355,other vegetables
+355,rolls/buns
+355,whole milk
+356,bottled water
+356,rolls/buns
+357,other vegetables
+357,tropical fruit
+357,whole milk
+358,rolls/buns
+358,sausage
+358,soda
+359,other vegetables
+359,tropical fruit
+360,bread
+360,butter
+360,soda
+361,other vegetables
+361,whole milk
+362,whole milk
+363,soda
+364,soda
+364,yogurt
+365,bread
+365,other vegetables
+365,whole milk
+366,curd
+367,citrus fruit
+367,other vegetables
+367,root vegetables
+368,margarine
+368,other vegetables
+368,rolls/buns
+368,soda
+368,whole milk
+369,citrus fruit
+369,margarine
+369,other vegetables
+369,soda
+369,tropical fruit
+369,whole milk
+370,root vegetables
+370,soda
+370,whole milk
+371,chocolate
+372,curd
+373,citrus fruit
+373,other vegetables
+373,rolls/buns
+373,whole milk
+374,rolls/buns
+374,whole milk
+375,citrus fruit
+376,chocolate
+376,other vegetables
+376,tropical fruit
+377,bottled water
+377,root vegetables
+377,whole milk
+378,other vegetables
+378,rolls/buns
+378,root vegetables
+378,tropical fruit
+378,whole milk
+379,whole milk
+380,butter
+380,tropical fruit
+381,soda
+382,citrus fruit
+382,other vegetables
+382,whole milk
+383,chocolate
+383,rolls/buns
+383,soda
+384,other vegetables
+384,rolls/buns
+384,root vegetables
+384,whole milk
+385,sausage
+385,tropical fruit
+386,bottled water
+387,bottled water
+387,root vegetables
+387,soda
+387,whole milk
+388,bread
+388,cream cheese
+388,curd
+388,rolls/buns
+388,root vegetables
+388,whole milk
+389,chocolate
+389,yogurt
+390,bottled water
+390,citrus fruit
+391,bread
+391,frozen vegetables
+391,rolls/buns
+391,whole milk
+392,rolls/buns
+393,margarine
+393,other vegetables
+393,rolls/buns
+393,soda
+394,butter
+394,chocolate
+394,other vegetables
+394,rolls/buns
+394,root vegetables
+394,tropical fruit
+394,whole milk
+395,citrus fruit
+395,whole milk
+396,bottled water
+396,frozen vegetables
+396,other vegetables
+396,whole milk
+397,cream cheese
+398,bottled water
+398,other vegetables
+398,rolls/buns
+398,whole milk
+399,citrus fruit
+399,rolls/buns
+399,soda
+399,whole milk
+400,root vegetables
+401,whole milk
+402,butter
+403,curd
+403,yogurt
+404,bottled water
+404,rolls/buns
+405,yogurt
+406,rolls/buns
+406,soda
+407,citrus fruit
+407,other vegetables
+407,soda
+408,bread
+408,root vegetables
+408,soda
+408,tropical fruit
+409,frozen vegetables
+409,other vegetables
+410,butter
+410,margarine
+410,root vegetables
+410,whole milk
+411,other vegetables
+411,sausage
+411,tropical fruit
+411,whole milk
+411,yogurt
+412,other vegetables
+412,rolls/buns
+412,sausage
+412,whole milk
+412,yogurt
+413,bread
+413,butter
+413,other vegetables
+413,whole milk
+414,other vegetables
+414,rolls/buns
+414,yogurt
+415,cream cheese
+415,other vegetables
+415,yogurt
+416,other vegetables
+416,root vegetables
+416,whole milk
+417,bread
+418,curd
+418,other vegetables
+419,butter
+420,sausage
+421,soda
+422,curd
+422,frozen vegetables
+422,root vegetables
+422,whole milk
+423,bread
+423,soda
+424,bread
+424,chocolate
+424,soda
+425,curd
+425,other vegetables
+426,other vegetables
+426,rolls/buns
+426,whole milk
+427,other vegetables
+427,soda
+428,other vegetables
+428,rolls/buns
+428,whole milk
+429,other vegetables
+430,tropical fruit
+431,bottled water
+431,other vegetables
+431,tropical fruit
+432,soda
+433,cream cheese
+434,other vegetables
+435,butter
+435,soda
+435,yogurt
+436,cream cheese
+436,soda
+436,tropical fruit
+437,curd
+438,coffee
+438,frozen vegetables
+439,root vegetables
+440,citrus fruit
+440,soda
+440,whole milk
+440,yogurt
+441,root vegetables
+441,tropical fruit
+442,other vegetables
+442,whole milk
+443,bottled water
+443,other vegetables
+444,other vegetables
+444,rolls/buns
+444,root vegetables
+444,sausage
+444,whole milk
+445,citrus fruit
+446,cream cheese
+446,other vegetables
+446,rolls/buns
+446,whole milk
+447,curd
+448,butter
+448,other vegetables
+448,soda
+449,curd
+449,frozen vegetables
+449,root vegetables
+450,citrus fruit
+450,other vegetables
+450,root vegetables
+450,whole milk
+451,bread
+451,root vegetables
+451,soda
+451,whole milk
+452,frozen vegetables
+452,margarine
+452,soda
+453,soda
+453,tropical fruit
+454,cream cheese
+454,other vegetables
+455,chocolate
+455,tropical fruit
+455,yogurt
+456,tropical fruit
+456,whole milk
+457,other vegetables
+457,rolls/buns
+457,soda
+457,whole milk
+458,other vegetables
+459,curd
+460,coffee
+460,sausage
+461,cream cheese
+461,rolls/buns
+461,tropical fruit
+462,other vegetables
+462,tropical fruit
+462,whole milk
+463,coffee
+463,frozen vegetables
+463,other vegetables
+463,whole milk
+463,yogurt
+464,bread
+464,margarine
+464,rolls/buns
+464,sausage
+465,cream cheese
+465,rolls/buns
+466,other vegetables
+466,tropical fruit
+466,whole milk
+466,yogurt
+467,rolls/buns
+468,cream cheese
+468,root vegetables
+468,yogurt
+469,other vegetables
+470,bottled water
+470,citrus fruit
+470,cream cheese
+471,bottled water
+471,coffee
+471,other vegetables
+471,whole milk
+472,margarine
+472,rolls/buns
+472,soda
+472,whole milk
+473,rolls/buns
+474,other vegetables
+474,rolls/buns
+475,coffee
+475,curd
+475,other vegetables
+475,yogurt
+476,other vegetables
+477,soda
+477,tropical fruit
+478,margarine
+479,bottled water
+480,margarine
+481,other vegetables
+481,tropical fruit
+482,other vegetables
+482,rolls/buns
+482,tropical fruit
+482,whole milk
+483,other vegetables
+483,rolls/buns
+483,tropical fruit
+483,whole milk
+484,other vegetables
+484,whole milk
+485,tropical fruit
+485,whole milk
+486,other vegetables
+487,soda
+488,bread
+488,rolls/buns
+489,rolls/buns
+489,whole milk
+490,other vegetables
+490,rolls/buns
+491,rolls/buns
+491,tropical fruit
+492,soda
+492,tropical fruit
+493,tropical fruit
+494,butter
+494,frozen vegetables
+494,rolls/buns
+494,root vegetables
+494,soda
+494,whole milk
+495,bottled water
+495,sausage
+495,soda
+496,other vegetables
+496,rolls/buns
+496,whole milk
+497,bread
+497,chocolate
+498,frozen vegetables
+498,yogurt
+499,tropical fruit
+500,yogurt
+501,other vegetables
+501,soda
+501,yogurt
+502,rolls/buns
+502,root vegetables
+502,soda
+502,tropical fruit
+502,whole milk
+502,yogurt
+503,other vegetables
+504,curd
+504,margarine
+505,rolls/buns
+505,soda
+505,whole milk
+506,coffee
+506,rolls/buns
+506,whole milk
+507,rolls/buns
+507,yogurt
+508,other vegetables
+508,rolls/buns
+508,soda
+508,whole milk
+508,yogurt
+509,bottled water
+509,butter
+510,tropical fruit
+511,frozen vegetables
+511,root vegetables
+512,other vegetables
+513,bottled water
+513,other vegetables
+513,rolls/buns
+513,whole milk
+514,bottled water
+514,citrus fruit
+514,cream cheese
+514,other vegetables
+514,rolls/buns
+514,whole milk
+515,rolls/buns
+515,soda
+516,other vegetables
+516,whole milk
+517,bottled water
+517,other vegetables
+517,whole milk
+518,bottled water
+518,curd
+518,sausage
+518,soda
+519,cream cheese
+519,margarine
+519,rolls/buns
+519,yogurt
+520,bottled water
+520,other vegetables
+520,rolls/buns
+521,rolls/buns
+522,citrus fruit
+522,other vegetables
+522,yogurt
+523,yogurt
+524,bread
+525,butter
+526,soda
+527,margarine
+527,tropical fruit
+527,whole milk
+528,frozen vegetables
+528,rolls/buns
+528,soda
+528,tropical fruit
+529,coffee
+529,other vegetables
+529,rolls/buns
+529,tropical fruit
+529,whole milk
+530,citrus fruit
+530,yogurt
+531,frozen vegetables
+531,other vegetables
+531,rolls/buns
+531,whole milk
+532,citrus fruit
+532,rolls/buns
+533,rolls/buns
+533,soda
+533,tropical fruit
+533,whole milk
+533,yogurt
+534,butter
+534,other vegetables
+535,cream cheese
+535,other vegetables
+536,coffee
+536,other vegetables
+536,rolls/buns
+536,root vegetables
+536,whole milk
+537,bottled water
+537,tropical fruit
+538,bottled water
+538,soda
+538,yogurt
+539,coffee
+539,frozen vegetables
+539,whole milk
+540,bread
+540,coffee
+540,other vegetables
+540,rolls/buns
+540,tropical fruit
+540,whole milk
+540,yogurt
+541,yogurt
+542,citrus fruit
+542,tropical fruit
+543,frozen vegetables
+543,other vegetables
+543,root vegetables
+543,tropical fruit
+543,whole milk
+544,frozen vegetables
+545,root vegetables
+545,whole milk
+546,coffee
+546,soda
+546,yogurt
+547,coffee
+547,yogurt
+548,other vegetables
+548,rolls/buns
+548,tropical fruit
+549,citrus fruit
+550,chocolate
+550,other vegetables
+550,rolls/buns
+550,whole milk
+551,soda
+552,cream cheese
+552,yogurt
+553,tropical fruit
+554,other vegetables
+554,whole milk
+555,other vegetables
+555,rolls/buns
+556,bottled water
+557,butter
+558,curd
+558,frozen vegetables
+559,other vegetables
+559,rolls/buns
+559,soda
+559,whole milk
+560,citrus fruit
+560,other vegetables
+560,rolls/buns
+560,soda
+560,whole milk
+561,root vegetables
+561,whole milk
+562,rolls/buns
+562,soda
+563,other vegetables
+563,soda
+563,whole milk
+564,rolls/buns
+564,root vegetables
+564,whole milk
+565,curd
+565,other vegetables
+566,other vegetables
+566,rolls/buns
+566,whole milk
+567,rolls/buns
+567,tropical fruit
+567,whole milk
+568,cream cheese
+568,soda
+568,tropical fruit
+569,other vegetables
+570,curd
+570,root vegetables
+571,butter
+571,other vegetables
+571,sausage
+571,soda
+572,citrus fruit
+572,margarine
+572,sausage
+573,bottled water
+573,other vegetables
+573,rolls/buns
+574,chocolate
+574,rolls/buns
+574,tropical fruit
+575,root vegetables
+575,yogurt
+576,other vegetables
+576,soda
+576,yogurt
+577,root vegetables
+577,whole milk
+578,chocolate
+578,coffee
+578,other vegetables
+578,root vegetables
+578,whole milk
+578,yogurt
+579,other vegetables
+579,rolls/buns
+579,root vegetables
+579,whole milk
+580,root vegetables
+581,soda
+581,yogurt
+582,rolls/buns
+583,citrus fruit
+583,frozen vegetables
+583,soda
+584,other vegetables
+584,rolls/buns
+585,other vegetables
+585,rolls/buns
+585,whole milk
+585,yogurt
+586,butter
+586,chocolate
+586,other vegetables
+586,root vegetables
+586,whole milk
+586,yogurt
+587,rolls/buns
+587,sausage
+588,butter
+588,citrus fruit
+589,curd
+589,other vegetables
+589,whole milk
+590,other vegetables
+590,rolls/buns
+590,sausage
+590,tropical fruit
+590,whole milk
+591,other vegetables
+592,other vegetables
+592,root vegetables
+592,whole milk
+593,butter
+594,root vegetables
+595,rolls/buns
+595,whole milk
+596,rolls/buns
+597,curd
+597,margarine
+597,other vegetables
+598,bread
+598,yogurt
+599,soda
+600,coffee
+600,cream cheese
+600,other vegetables
+600,rolls/buns
+600,whole milk
+601,frozen vegetables
+602,margarine
+603,chocolate
+603,other vegetables
+603,rolls/buns
+603,root vegetables
+603,whole milk
+604,other vegetables
+604,whole milk
+604,yogurt
+605,butter
+605,soda
+606,soda
+607,bread
+608,bottled water
+608,other vegetables
+609,other vegetables
+609,rolls/buns
+609,soda
+609,whole milk
+610,cream cheese
+610,other vegetables
+610,rolls/buns
+610,root vegetables
+610,soda
+610,whole milk
+611,yogurt
+612,other vegetables
+612,whole milk
+613,soda
+614,rolls/buns
+614,soda
+614,whole milk
+615,other vegetables
+615,rolls/buns
+615,whole milk
+615,yogurt
+616,citrus fruit
+616,other vegetables
+616,whole milk
+617,butter
+617,chocolate
+618,citrus fruit
+618,cream cheese
+618,other vegetables
+618,rolls/buns
+618,tropical fruit
+618,whole milk
+619,curd
+619,rolls/buns
+619,whole milk
+620,bread
+620,curd
+620,rolls/buns
+620,root vegetables
+620,whole milk
+621,other vegetables
+621,rolls/buns
+621,root vegetables
+621,soda
+621,whole milk
+622,bottled water
+622,other vegetables
+622,rolls/buns
+622,tropical fruit
+622,whole milk
+623,citrus fruit
+623,other vegetables
+624,soda
+625,frozen vegetables
+626,other vegetables
+626,rolls/buns
+626,whole milk
+627,citrus fruit
+627,soda
+628,other vegetables
+629,tropical fruit
+630,frozen vegetables
+630,sausage
+631,chocolate
+632,margarine
+632,other vegetables
+632,rolls/buns
+632,whole milk
+633,cream cheese
+634,soda
+635,sausage
+636,sausage
+636,soda
+637,rolls/buns
+637,whole milk
+638,rolls/buns
+638,yogurt
+639,bottled water
+640,yogurt
+641,other vegetables
+641,soda
+641,whole milk
+642,bottled water
+643,bottled water
+643,rolls/buns
+644,coffee
+644,curd
+644,rolls/buns
+644,yogurt
+645,margarine
+645,rolls/buns
+646,bread
+646,soda
+646,yogurt
+647,soda
+648,butter
+648,citrus fruit
+648,other vegetables
+648,yogurt
+649,bread
+649,butter
+649,other vegetables
+649,whole milk
+650,rolls/buns
+650,whole milk
+651,rolls/buns
+651,whole milk
+652,bottled water
+652,frozen vegetables
+652,other vegetables
+652,root vegetables
+652,tropical fruit
+652,whole milk
+653,coffee
+653,tropical fruit
+654,cream cheese
+654,other vegetables
+654,root vegetables
+654,sausage
+655,yogurt
+656,coffee
+657,frozen vegetables
+657,other vegetables
+657,whole milk
+658,chocolate
+658,cream cheese
+658,other vegetables
+658,rolls/buns
+658,whole milk
+658,yogurt
+659,citrus fruit
+659,rolls/buns
+659,soda
+659,whole milk
+660,chocolate
+660,citrus fruit
+660,curd
+660,rolls/buns
+660,sausage
+660,tropical fruit
+660,whole milk
+661,bread
+662,soda
+663,yogurt
+664,chocolate
+665,curd
+666,other vegetables
+666,root vegetables
+666,sausage
+666,whole milk
+667,frozen vegetables
+667,other vegetables
+667,rolls/buns
+668,sausage
+669,other vegetables
+670,frozen vegetables
+670,rolls/buns
+671,other vegetables
+671,rolls/buns
+671,whole milk
+672,butter
+672,tropical fruit
+673,coffee
+673,rolls/buns
+674,other vegetables
+675,margarine
+675,rolls/buns
+675,whole milk
+675,yogurt
+676,bottled water
+676,soda
+676,yogurt
+677,coffee
+678,citrus fruit
+678,frozen vegetables
+679,bottled water
+679,margarine
+679,other vegetables
+679,rolls/buns
+679,soda
+679,whole milk
+680,citrus fruit
+680,other vegetables
+681,root vegetables
+681,whole milk
+682,citrus fruit
+682,other vegetables
+682,whole milk
+683,sausage
+684,frozen vegetables
+685,other vegetables
+685,soda
+685,whole milk
+686,butter
+686,curd
+687,other vegetables
+687,rolls/buns
+687,soda
+687,whole milk
+688,bottled water
+688,coffee
+688,other vegetables
+689,bottled water
+689,butter
+689,other vegetables
+690,chocolate
+691,chocolate
+691,other vegetables
+691,rolls/buns
+692,rolls/buns
+692,whole milk
+693,frozen vegetables
+693,other vegetables
+693,rolls/buns
+693,root vegetables
+693,soda
+693,whole milk
+694,margarine
+694,yogurt
+695,coffee
+695,other vegetables
+695,tropical fruit
+696,bottled water
+696,other vegetables
+696,whole milk
+697,sausage
+698,bottled water
+699,bottled water
+699,other vegetables
+699,rolls/buns
+699,tropical fruit
+699,whole milk
+699,yogurt
+700,citrus fruit
+701,bottled water
+701,other vegetables
+701,rolls/buns
+701,tropical fruit
+701,whole milk
+701,yogurt
+702,bottled water
+702,margarine
+702,other vegetables
+702,rolls/buns
+702,root vegetables
+702,whole milk
+703,coffee
+703,curd
+703,rolls/buns
+703,root vegetables
+703,whole milk
+704,coffee
+705,citrus fruit
+705,other vegetables
+705,rolls/buns
+705,tropical fruit
+705,whole milk
+706,frozen vegetables
+706,other vegetables
+706,whole milk
+707,bread
+707,root vegetables
+708,other vegetables
+708,rolls/buns
+708,soda
+708,tropical fruit
+708,whole milk
+708,yogurt
+709,bottled water
+709,margarine
+709,soda
+709,yogurt
+710,soda
+711,rolls/buns
+711,root vegetables
+711,soda
+711,whole milk
+711,yogurt
+712,coffee
+713,margarine
+714,other vegetables
+714,yogurt
+715,bottled water
+715,rolls/buns
+715,soda
+716,citrus fruit
+716,margarine
+716,rolls/buns
+717,cream cheese
+717,other vegetables
+717,rolls/buns
+718,curd
+718,rolls/buns
+718,soda
+719,bread
+720,bottled water
+720,other vegetables
+721,bottled water
+721,citrus fruit
+721,root vegetables
+721,whole milk
+722,other vegetables
+722,rolls/buns
+722,tropical fruit
+722,whole milk
+723,curd
+723,other vegetables
+723,soda
+723,yogurt
+724,other vegetables
+725,frozen vegetables
+725,rolls/buns
+726,margarine
+726,whole milk
+727,bottled water
+727,other vegetables
+727,soda
+727,whole milk
+728,rolls/buns
+729,frozen vegetables
+730,chocolate
+730,coffee
+730,other vegetables
+730,rolls/buns
+730,tropical fruit
+730,whole milk
+731,citrus fruit
+731,tropical fruit
+731,yogurt
+732,bottled water
+732,other vegetables
+732,rolls/buns
+732,soda
+732,whole milk
+733,bread
+734,rolls/buns
+734,whole milk
+735,other vegetables
+735,sausage
+736,bottled water
+736,frozen vegetables
+736,rolls/buns
+736,soda
+736,tropical fruit
+736,whole milk
+737,citrus fruit
+737,tropical fruit
+738,bread
+738,other vegetables
+738,tropical fruit
+738,whole milk
+739,rolls/buns
+740,frozen vegetables
+740,whole milk
+741,rolls/buns
+742,frozen vegetables
+742,rolls/buns
+743,other vegetables
+744,margarine
+744,other vegetables
+745,other vegetables
+745,rolls/buns
+745,root vegetables
+745,whole milk
+746,margarine
+746,other vegetables
+746,tropical fruit
+747,bread
+747,curd
+747,other vegetables
+747,rolls/buns
+747,whole milk
+748,yogurt
+749,soda
+750,soda
+751,other vegetables
+751,rolls/buns
+751,soda
+751,whole milk
+752,bottled water
+752,other vegetables
+752,whole milk
+753,soda
+753,tropical fruit
+754,other vegetables
+754,tropical fruit
+754,whole milk
+755,other vegetables
+755,rolls/buns
+755,tropical fruit
+755,yogurt
+756,other vegetables
+756,rolls/buns
+756,whole milk
+756,yogurt
+757,bread
+757,rolls/buns
+758,bottled water
+758,cream cheese
+759,rolls/buns
+759,yogurt
+760,bottled water
+760,chocolate
+760,rolls/buns
+760,root vegetables
+760,soda
+760,whole milk
+761,coffee
+762,bottled water
+763,other vegetables
+763,root vegetables
+763,whole milk
+763,yogurt
+764,bottled water
+764,chocolate
+764,soda
+765,bread
+765,butter
+765,other vegetables
+765,root vegetables
+766,bread
+766,rolls/buns
+766,soda
+766,whole milk
+767,coffee
+767,rolls/buns
+767,whole milk
+768,coffee
+768,cream cheese
+768,root vegetables
+768,whole milk
+768,yogurt
+769,other vegetables
+769,rolls/buns
+769,soda
+769,whole milk
+769,yogurt
+770,coffee
+771,other vegetables
+771,yogurt
+772,other vegetables
+772,whole milk
+773,other vegetables
+773,whole milk
+773,yogurt
+774,rolls/buns
+774,root vegetables
+774,whole milk
+775,bread
+775,butter
+775,rolls/buns
+775,soda
+776,coffee
+776,curd
+776,rolls/buns
+776,yogurt
+777,cream cheese
+777,other vegetables
+778,rolls/buns
+779,other vegetables
+779,rolls/buns
+779,whole milk
+780,rolls/buns
+780,whole milk
+780,yogurt
+781,bottled water
+781,other vegetables
+781,rolls/buns
+781,whole milk
+782,rolls/buns
+782,whole milk
+783,bread
+783,chocolate
+783,rolls/buns
+783,soda
+783,tropical fruit
+784,coffee
+784,cream cheese
+784,yogurt
+785,soda
+786,cream cheese
+786,rolls/buns
+787,bottled water
+787,cream cheese
+787,frozen vegetables
+787,other vegetables
+787,rolls/buns
+787,soda
+787,whole milk
+788,butter
+788,root vegetables
+789,citrus fruit
+789,rolls/buns
+790,frozen vegetables
+790,other vegetables
+790,root vegetables
+790,whole milk
+791,cream cheese
+791,other vegetables
+791,tropical fruit
+792,margarine
+793,yogurt
+794,bottled water
+794,root vegetables
+794,whole milk
+795,butter
+795,sausage
+795,whole milk
+796,other vegetables
+797,other vegetables
+797,whole milk
+798,curd
+798,rolls/buns
+798,whole milk
+799,bottled water
+799,other vegetables
+799,root vegetables
+799,soda
+799,whole milk
+800,other vegetables
+800,whole milk
